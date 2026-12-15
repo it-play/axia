@@ -34,8 +34,8 @@ import team.themoment.axia.theme.DossierType
 import kotlin.math.exp
 import kotlin.math.floor
 
-/** 행정구역 하나가 화면에서 이 크기(dp)를 넘으면 그 나라의 행정구역 경계를 그린다. */
-private const val REGION_BORDER_MIN_SIZE_DP = 34f
+/** 지도 1단위(경도 1도)가 화면에서 이 크기(dp)를 넘으면 모든 나라의 행정구역 경계를 함께 그린다. */
+private const val REGION_BORDER_MIN_ZOOM_DP = 12f
 private const val SCROLL_ZOOM_SPEED = 0.12f
 private val mouseDragThreshold = 5.dp
 
@@ -143,7 +143,6 @@ private fun DrawScope.drawWorldCopy(
     val countryStroke = Stroke(width = 1.1f * pixelsPerDp / zoom)
     val regionStroke = Stroke(width = 0.6f * pixelsPerDp / zoom)
     val selectionStroke = Stroke(width = 1.8f * pixelsPerDp / zoom)
-    val regionBorderMinSize = REGION_BORDER_MIN_SIZE_DP * pixelsPerDp / zoom
     val selectedCountryId = selectedRegionId?.let { regionOwners[it] ?: model.countryOf(it) }
 
     withTransform({
@@ -170,10 +169,8 @@ private fun DrawScope.drawWorldCopy(
             drawPath(path, overlay ?: fillColor(fill))
             if (selectedCountryId == owner) drawPath(path, MapPalette.selectedCountry)
         }
-        borders.regions.forEach { region ->
-            if (region.typicalRegionSize >= regionBorderMinSize && region.bounds.overlaps(area)) {
-                drawPath(region.path, MapPalette.regionBorder, style = regionStroke)
-            }
+        if (zoom >= REGION_BORDER_MIN_ZOOM_DP * pixelsPerDp) {
+            drawBorderTiles(borders.regions, area, MapPalette.regionBorder, regionStroke)
         }
         drawBorderTiles(borders.countries, area, MapPalette.countryBorder, countryStroke)
         drawBorderTiles(model.coasts, area, MapPalette.coast, coastStroke)

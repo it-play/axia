@@ -5,10 +5,8 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Path
 import team.themoment.axia.simulation.world.CountryKind
 import team.themoment.axia.simulation.world.World
-import kotlin.math.abs
 import kotlin.math.atan2
 import kotlin.math.floor
-import kotlin.math.sqrt
 
 class CountryFill(
     val countryId: String,
@@ -20,13 +18,6 @@ class CountryFill(
 
 class BorderTile(
     val bounds: Rect,
-    val path: Path,
-)
-
-/** 한 국가의 행정구역 경계. [typicalRegionSize]는 행정구역 하나의 대략적인 한 변 길이(투영 좌표)다. */
-class RegionBorders(
-    val bounds: Rect,
-    val typicalRegionSize: Float,
     val path: Path,
 )
 
@@ -127,7 +118,7 @@ class WorldMapModel(
 
     class PoliticalBorders(
         val countries: List<BorderTile>,
-        val regions: List<RegionBorders>,
+        val regions: List<BorderTile>,
     )
 
     private fun borderTiles(lines: List<BorderLine>): List<BorderTile> =
@@ -173,7 +164,7 @@ class WorldMapModel(
     }
 
     fun politicalBorders(owners: Map<String, String>): PoliticalBorders {
-        val domestic = mutableMapOf<String, MutableList<BorderLine>>()
+        val domestic = mutableListOf<BorderLine>()
         val international = mutableListOf<BorderLine>()
         landBorders.forEach { line ->
             val owner =
@@ -186,20 +177,9 @@ class WorldMapModel(
                         .distinct()
                         .singleOrNull()
                 }
-            if (owner == null) international += line else domestic.getOrPut(owner) { mutableListOf() } += line
+            if (owner == null) international += line else domestic += line
         }
-        val regionalShapes = if (owners.isEmpty()) regionsByCountry else regions.groupBy { owners[it.id] ?: countryOf(it.id) }
-        val borders =
-            domestic.map { (owner, lines) ->
-                val shapes = regionalShapes.getValue(owner)
-                val area = abs(shapes.sumOf { shape -> shape.rings.sumOf(::signedArea) })
-                RegionBorders(
-                    bounds = lines.map(BorderLine::bounds).reduce(::unionOf),
-                    typicalRegionSize = sqrt(area / shapes.size).toFloat(),
-                    path = Path().apply { lines.forEach { addPolyline(it.points) } },
-                )
-            }
-        return PoliticalBorders(borderTiles(international), borders)
+        return PoliticalBorders(borderTiles(international), borderTiles(domestic))
     }
 
     fun countryHighlight(countryId: String): Path =
@@ -273,13 +253,3 @@ private fun unionOf(
     a: Rect,
     b: Rect,
 ): Rect = Rect(minOf(a.left, b.left), minOf(a.top, b.top), maxOf(a.right, b.right), maxOf(a.bottom, b.bottom))
-
-private fun signedArea(ring: FloatArray): Double {
-    var area = 0.0
-    var j = ring.size - 2
-    for (i in ring.indices step 2) {
-        area += ring[j].toDouble() * ring[i + 1] - ring[i].toDouble() * ring[j + 1]
-        j = i
-    }
-    return area / 2.0
-}
