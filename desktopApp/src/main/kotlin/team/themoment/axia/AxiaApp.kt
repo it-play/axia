@@ -24,6 +24,7 @@ import team.themoment.axia.simulation.world.Country
 import team.themoment.axia.simulation.world.World
 import team.themoment.axia.theme.CampaignTypography
 import team.themoment.axia.ui.dossier.MetricTooltipHost
+import team.themoment.axia.ui.dossier.WorkingDossier
 import team.themoment.axia.ui.feedback.DialogAction
 import team.themoment.axia.update.AppUpdater
 import team.themoment.axia.update.UpdateNotice
@@ -73,7 +74,7 @@ internal fun AxiaApp(
         }
         val busy = campaigns.busy
         if (busy != null) {
-            AlertDialog(onDismissRequest = {}, confirmButton = {}, text = { Text(busy) })
+            WorkingDossier(busy)
         } else {
             campaigns.message?.let { message ->
                 AlertDialog(
