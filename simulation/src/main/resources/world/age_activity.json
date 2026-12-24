@@ -1,0 +1,461 @@
+{
+  "AUS": {
+    "workingAgeParticipation": 0.8083,
+    "olderParticipation": 0.15506,
+    "year": 2023,
+    "source": "BA:518",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.5491624,
+      "upperRate": 0.5674962,
+      "year": 2023,
+      "source": "\ud638\uc8fc DSS \u00b7 Services Australia \ub178\ub839\uc5f0\uae08",
+      "rangeNote": "\ud574\uc678\u00b7\uc8fc\uc18c \ubbf8\ud655\uc778 \uc218\uae09\uc790\uc640 \uc9c0\uae09\ub960 \ubbf8\ud655\uc815\uc790\uac00 \uc788\uc5b4 \uad6d\ub0b4 \uc218\uae09 \ud558\ud55c\uc744 \uc501\ub2c8\ub2e4."
+    }
+  },
+  "BRA": {
+    "workingAgeParticipation": 0.70305,
+    "olderParticipation": 0.1479,
+    "year": 2023,
+    "source": "BX:6355",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.8076445,
+      "year": 2023,
+      "source": "IBGE PNAD \u00b7 \uacf5\uc801 \ud1f4\uc9c1\u00b7\uc720\uc871\uc5f0\uae08"
+    }
+  },
+  "CAN": {
+    "workingAgeParticipation": 0.80262,
+    "olderParticipation": 0.1493,
+    "year": 2023,
+    "source": "BA:147",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.9244898,
+      "year": 2023,
+      "source": "\uce90\ub098\ub2e4 \ud1b5\uacc4\uccad \u00b7 OAS\u00b7\uc5f0\ubc29 \ubcf4\ucda9\uae09\uc5ec"
+    }
+  },
+  "CHN": {
+    "workingAgeParticipation": 0.75202,
+    "olderParticipation": 0.20598,
+    "year": 2023,
+    "source": "XA:2070",
+    "series": "EAP_2WAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.6095,
+      "upperRate": 0.6795,
+      "year": 2015,
+      "source": "\uc911\uad6d CHARLS \u00b7 \uacf5\uc801\uc5f0\uae08 \uc218\uae09 \uc870\uc0ac",
+      "rangeNote": "65\uc138 \uc774\uc0c1 \ub0a8\ub140\ubcc4 \uacf5\ud45c\uc728\uc5d0\uc11c \uad6c\ud55c \uc870\uc0ac \ub2f9\uc2dc \ubc94\uc704\uc785\ub2c8\ub2e4. \uc218\uc694\uc5d0\ub294 \ud558\ud55c\uc744 \uc501\ub2c8\ub2e4."
+    }
+  },
+  "DEU": {
+    "workingAgeParticipation": 0.79825,
+    "olderParticipation": 0.09076,
+    "year": 2023,
+    "source": "BA:2242",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0311201,
+      "nonEmployedOfWorkingAge": 0.021885,
+      "nonEmployedOfAgeBand": 0.0617022,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.92,
+      "year": 2023,
+      "source": "\ub3c5\uc77c ASID \u00b7 6\uac1c \uc81c\ub3c4 \ubcf8\uc778 \ub178\ud6c4\uae09\uc5ec, 85\uc138 \uc774\uc0c1 \uc870\uc0ac \uac31\uc2e0 \ucd94\uacc4"
+    }
+  },
+  "EGY": {
+    "workingAgeParticipation": 0.46642,
+    "olderParticipation": 0.1112,
+    "year": 2023,
+    "source": "BA:582",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.57,
+      "year": 2023,
+      "source": "\uc774\uc9d1\ud2b8 ELMPS \u00b7 \uac1c\uc778 \ub178\ub839\uc5f0\uae08 \uc218\uae09 \uc870\uc0ac"
+    }
+  },
+  "EST": {
+    "workingAgeParticipation": 0.8164,
+    "olderParticipation": 0.18122,
+    "year": 2023,
+    "source": "BA:42",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0339914,
+      "nonEmployedOfWorkingAge": 0.0169373,
+      "nonEmployedOfAgeBand": 0.0556836,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.9575714,
+      "upperRate": 1.0,
+      "year": 2023,
+      "source": "\uc5d0\uc2a4\ud1a0\ub2c8\uc544 \ud1b5\uacc4\uccad \u00b7 \uc5f0\ub9d0 \uad6d\uac00 \ub178\ub839\uc5f0\uae08",
+      "rangeNote": "\uad6d\uc81c\ud611\uc815\uc5d0 \ub530\ub77c \uc9c0\uc5ed \ubbf8\ubc30\ubd84\ub41c \uc218\uae09\uc790\uc758 \uc5f0\ub839\uc744 \ubab0\ub77c \ud574\ub2f9 \uc778\uc6d0\uc744 \ubaa8\ub450 \ube80 \ud558\ud55c\uc744 \uc501\ub2c8\ub2e4."
+    }
+  },
+  "FIN": {
+    "workingAgeParticipation": 0.79854,
+    "olderParticipation": 0.09639,
+    "year": 2023,
+    "source": "BA:2486",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0355472,
+      "nonEmployedOfWorkingAge": 0.0178029,
+      "nonEmployedOfAgeBand": 0.058569,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.9896615,
+      "year": 2023,
+      "source": "\ud540\ub780\ub4dc \uc5f0\uae08\uc13c\ud130 \u00b7 \uac70\uc8fc\uc790 \ub178\ub839\u00b7\ubd80\ubd84\ub178\ub839\uc5f0\uae08"
+    }
+  },
+  "FRA": {
+    "workingAgeParticipation": 0.74467,
+    "olderParticipation": 0.04712,
+    "year": 2023,
+    "source": "BA:148",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0563557,
+      "nonEmployedOfWorkingAge": 0.0497201,
+      "nonEmployedOfAgeBand": 0.157317,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.9500018,
+      "year": 2023,
+      "source": "\ud504\ub791\uc2a4 DREES ANCETRE \u00b7 \uac70\uc8fc\uc790 \ubcf8\uc778\uad8c\ub9ac \uc5f0\uae08 \ucd94\uacc4"
+    }
+  },
+  "GBR": {
+    "workingAgeParticipation": 0.76995,
+    "olderParticipation": 0.11627,
+    "year": 2023,
+    "source": "BA:666",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.9164605,
+      "upperRate": 0.9200563,
+      "year": 2023,
+      "source": "\uc601\uad6d DWP\u00b7\ubd81\uc544\uc77c\ub79c\ub4dc DfC \u00b7 5\uc6d4 \uad6d\uac00\uc5f0\uae08, 6\uc6d4 \uc778\uad6c",
+      "rangeNote": "\ubd81\uc544\uc77c\ub79c\ub4dc \uc9c0\uae09\uc561\u00b7\uc8fc\uc18c\ub294 \ubcc4\ub3c4 \ud45c\uc785\ub2c8\ub2e4. \uc218\uc694\uc5d0\ub294 \ud558\ud55c\uc744 \uc4f0\uba70 \uc140 \uad50\ub780\uacfc \uc778\uad6c \uae30\uc900\uc6d4 \ucc28\uc774\ub85c \ubc94\uc704\ub294 \uadfc\uc0ac\uce58\uc785\ub2c8\ub2e4."
+    }
+  },
+  "IDN": {
+    "workingAgeParticipation": 0.69394,
+    "olderParticipation": 0.4709,
+    "year": 2023,
+    "source": "BA:510",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.103,
+      "year": 2023,
+      "source": "\uc778\ub3c4\ub124\uc2dc\uc544 ILAS \u00b7 9\uac1c \uc8fc \uac1c\uc778\uac00\uc911 \uc870\uc0ac, \ubcf8\uc778\uc774 \uc2e0\uace0\ud55c \uc5f0\uae08\uc18c\ub4dd"
+    }
+  },
+  "IND": {
+    "workingAgeParticipation": 0.59006,
+    "olderParticipation": 0.23854,
+    "year": 2023,
+    "source": "BA:14121",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.3945,
+      "upperRate": 0.4075,
+      "year": 2019,
+      "source": "\uc778\ub3c4 LASI 2017~2019\ub144 \u00b7 \uacf5\uc801\uc5f0\uae08 \uc218\uae09 \uc870\uc0ac",
+      "rangeNote": "65\uc138 \uc774\uc0c1 \ub0a8\ub140\ubcc4 \uacf5\ud45c\uc728\uc5d0\uc11c \uad6c\ud55c \uc870\uc0ac \ub2f9\uc2dc \ubc94\uc704\uc785\ub2c8\ub2e4. \uc218\uc694\uc5d0\ub294 \ud558\ud55c\uc744 \uc501\ub2c8\ub2e4."
+    }
+  },
+  "IRN": {
+    "workingAgeParticipation": 0.4438,
+    "olderParticipation": 0.08191,
+    "year": 2023,
+    "source": "BA:675",
+    "series": "EAP_DWAP_SEX_AGE_RT"
+  },
+  "ISR": {
+    "workingAgeParticipation": 0.74021,
+    "olderParticipation": 0.22281,
+    "year": 2023,
+    "source": "BA:706",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.8728319,
+      "year": 2023,
+      "source": "\uc774\uc2a4\ub77c\uc5d8 NII \u00b7 \ub178\ub839\u00b7\uc720\uc871\uc5f0\uae08, \uac74\uac15\ubcf4\ud5d8 \ub4f1\ub85d\uc778\uad6c \uae30\ucd08\u00b7\uae30\ub9d0 \ud3c9\uade0 \uae30\uc900"
+    }
+  },
+  "ITA": {
+    "workingAgeParticipation": 0.66678,
+    "olderParticipation": 0.05417,
+    "year": 2023,
+    "source": "BA:2238",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0346799,
+      "nonEmployedOfWorkingAge": 0.0307868,
+      "nonEmployedOfAgeBand": 0.0835306,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.7077243,
+      "upperRate": 0.7077319,
+      "year": 2022,
+      "source": "\uc774\ud0c8\ub9ac\uc544 ISTAT \u00b7 \uad6d\ub0b4 \ub178\ub839\u00b7\uadfc\uc18d\uc5f0\uae08",
+      "rangeNote": "\uad6d\ub0b4 \uc218\uae09\uc790 \uc911 108\uba85\uc758 \uc5f0\ub839\uc774 \ubbf8\uc0c1\uc785\ub2c8\ub2e4. \uc218\uc694\uc5d0\ub294 65\uc138 \uc774\uc0c1\uc774 \ud655\uc778\ub41c \uc778\uc6d0\uc744 \uc501\ub2c8\ub2e4."
+    }
+  },
+  "JPN": {
+    "workingAgeParticipation": 0.81094,
+    "olderParticipation": 0.2565,
+    "year": 2023,
+    "source": "BA:259",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.952,
+      "year": 2023,
+      "source": "\ud6c4\uc0dd\ub178\ub3d9\uc131 \uad6d\ubbfc\uc0dd\ud65c\uae30\ucd08\uc870\uc0ac \u00b7 \uacf5\uc801\uc5f0\uae08\u00b7\uc740\uae09"
+    },
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.027988,
+      "nonEmployedOfWorkingAge": 0.0087167,
+      "nonEmployedOfAgeBand": 0.0867391,
+      "year": 2022,
+      "source": "\ud6c4\uc0dd\ub178\ub3d9\uc131 11\uc6d4 \ub178\ub839\uc5f0\uae08 \u00b7 \ube44\ucde8\uc5c5 64.69\ub9cc \uba85, \ucde8\uc5c5 \ubbf8\uc0c1 \uc81c\uc678",
+      "fromAge": 60
+    }
+  },
+  "KOR": {
+    "workingAgeParticipation": 0.7148,
+    "olderParticipation": 0.39724,
+    "year": 2023,
+    "source": "BA:222",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.909,
+      "year": 2023,
+      "source": "\ud1b5\uacc4\uccad 11\uc885 \uc5f0\uae08 \u00b7 \uc720\uc871\u00b7\uc7a5\uc560\u00b7\uc8fc\ud0dd\uc5f0\uae08 \ub4f1 \ud3ec\ud568"
+    }
+  },
+  "LTU": {
+    "workingAgeParticipation": 0.78772,
+    "olderParticipation": 0.12715,
+    "year": 2023,
+    "source": "BA:2245",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0287166,
+      "nonEmployedOfWorkingAge": 0.0191979,
+      "nonEmployedOfAgeBand": 0.0563579,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.942455,
+      "upperRate": 1.0,
+      "year": 2023,
+      "source": "\ub9ac\ud22c\uc544\ub2c8\uc544 \ud1b5\uacc4\uccad\u00b7Sodra \u00b7 \uae30\uc5ec\ud615 \ub178\ub839\uc5f0\uae08",
+      "rangeNote": "\ud574\uc678 \uc218\uae09\uc790\uc758 \uc5f0\ub839\uc744 \ubab0\ub77c \ud574\uc678 \uc218\uae09\uc790 \uc804\uc6d0\uc744 \ube80 \uad6d\ub0b4 \ud558\ud55c\uc744 \uc801\uc6a9\ud569\ub2c8\ub2e4."
+    }
+  },
+  "LVA": {
+    "workingAgeParticipation": 0.76644,
+    "olderParticipation": 0.14768,
+    "year": 2023,
+    "source": "BA:2246",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0328361,
+      "nonEmployedOfWorkingAge": 0.0180041,
+      "nonEmployedOfAgeBand": 0.054503,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.9900868,
+      "year": 2023,
+      "source": "\ub77c\ud2b8\ube44\uc544 VSAA \u00b7 \uad6d\ub0b4 \ub178\ub839\uc5f0\uae08"
+    }
+  },
+  "PAK": {
+    "workingAgeParticipation": 0.54686,
+    "olderParticipation": 0.19976,
+    "year": 2023,
+    "source": "XA:2080",
+    "series": "EAP_2WAP_SEX_AGE_RT"
+  },
+  "POL": {
+    "workingAgeParticipation": 0.74827,
+    "olderParticipation": 0.06587,
+    "year": 2023,
+    "source": "BA:432",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0617179,
+      "nonEmployedOfWorkingAge": 0.0510703,
+      "nonEmployedOfAgeBand": 0.1767073,
+      "year": 2023,
+      "source": "EU-LFS"
+    },
+    "olderPension": {
+      "rate": 0.9546787,
+      "shareOfOlder": 0.632794,
+      "throughAge": 74,
+      "year": 2023,
+      "source": "EU-LFS \ub178\ub839\uc5f0\uae08"
+    }
+  },
+  "PRK": {
+    "workingAgeParticipation": 0.88884,
+    "olderParticipation": 0.43606,
+    "year": 2023,
+    "source": "XA:1957",
+    "series": "EAP_2WAP_SEX_AGE_RT"
+  },
+  "RUS": {
+    "workingAgeParticipation": 0.76286,
+    "olderParticipation": 0.06127,
+    "year": 2023,
+    "source": "BA:120",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.988159,
+      "year": 2023,
+      "source": "\ub7ec\uc2dc\uc544 \ud1b5\uacc4\uccad \u00b7 \uc774\ub4ec\ud574 \uc870\uc0ac\ud55c \ub178\ub839\u00b7\uadfc\uc18d\uc5f0\uae08, \uc5f0\uac04 \uc218\uae09\uc561 \ud655\uc778"
+    },
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.1304782,
+      "nonEmployedOfWorkingAge": 0.0581187,
+      "nonEmployedOfAgeBand": 0.1926635,
+      "year": 2023,
+      "source": "\ub7ec\uc2dc\uc544 \ud1b5\uacc4\uccad \uac00\uad6c\uc870\uc0ac \u00b7 \uc5f0\uac04 \uadfc\ub85c\u00b7\ubd80\uc5c5 \uc18c\ub4dd \uc5c6\ub294 \ube44\ucde8\uc5c5 \uc218\uae09\uc790"
+    }
+  },
+  "RWA": {
+    "workingAgeParticipation": 0.66326,
+    "olderParticipation": 0.28946,
+    "year": 2023,
+    "source": "BA:1590",
+    "series": "EAP_DWAP_SEX_AGE_RT"
+  },
+  "SAU": {
+    "workingAgeParticipation": 0.67952,
+    "olderParticipation": 0.29743,
+    "year": 2023,
+    "source": "BA:627",
+    "series": "EAP_DWAP_SEX_AGE_RT"
+  },
+  "THA": {
+    "workingAgeParticipation": 0.75826,
+    "olderParticipation": 0.27273,
+    "year": 2023,
+    "source": "BA:741",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.7518567,
+      "upperRate": 0.848067,
+      "year": 2023,
+      "source": "\ud0dc\uad6d \ud68c\uacc4\uac10\uc0ac\ucd1d\uad6d \u00b7 \ub178\ub839\uc218\ub2f9 \uc9c0\uae09\ubd84",
+      "rangeNote": "60~69\uc138 \uc218\uae09\uc790\ub97c \ud55c \uad6c\uac04\uc73c\ub85c \uc9d1\uacc4\ud569\ub2c8\ub2e4. \ud68c\uacc4\uc5f0\ub3c4 \uc9c0\uae09\uacfc \uc5f0\ub9d0 \ub4f1\ub85d\uc778\uad6c\ub85c \uad6c\ud55c \uadfc\uc0ac \ubc94\uc704\uc758 \ud558\ud55c\uc744 \uc501\ub2c8\ub2e4."
+    }
+  },
+  "TUR": {
+    "workingAgeParticipation": 0.59534,
+    "olderParticipation": 0.12243,
+    "year": 2023,
+    "source": "BA:622",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.4951031,
+      "upperRate": 0.4956373,
+      "year": 2023,
+      "source": "\ud280\ub974\ud0a4\uc608 SGK \u00b7 \uae30\uc5ec\ud615 \ubcf8\uc778 \ub178\ub839\uc5f0\uae08, \ube44\uae30\uc5ec \ub178\ub839\uc218\ub2f9 \uc81c\uc678",
+      "rangeNote": "\ud574\uc678 \uc9c0\uae09\ubd84\uc758 \uc5f0\ub839\uc744 \uad6c\ubd84\ud560 \uc218 \uc5c6\uc5b4 \uad6d\ub0b4 65\uc138 \uc774\uc0c1 \uc218\uae09\uc790\uc758 \ud558\ud55c\uc744 \uc801\uc6a9\ud569\ub2c8\ub2e4."
+    }
+  },
+  "TWN": {
+    "workingAgeParticipation": 0.720282,
+    "olderParticipation": 0.0991,
+    "year": 2023,
+    "source": "DGBAS 2023 Manpower Survey Tables 4, 6, 8",
+    "series": "TWN_MANPOWER_SURVEY",
+    "olderPension": {
+      "rate": 0.4210308,
+      "year": 2023,
+      "source": "\ub300\ub9cc \ub178\ub3d9\ubcf4\ud5d8\uad6d \u00b7 \uad6d\ubbfc\uc5f0\uae08 \ub178\ub839\u00b7\uae30\ubcf8\ubcf4\uc7a5\uae09\uc5ec, \ud638\uc801 \uc778\uad6c \uae30\uc900"
+    }
+  },
+  "UKR": {
+    "workingAgeParticipation": 0.72712,
+    "olderParticipation": 0.08263,
+    "year": 2021,
+    "source": "BA:475",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.66229,
+      "year": 2021,
+      "source": "\uc138\uacc4\uc740\ud589 Findex \u00b7 \uc804\uba74 \uce68\uacf5 \uc804 65\uc138 \uc774\uc0c1 \uc815\ubd80\u00b7\uad70\u00b7\uacf5\uacf5\ubd80\ubb38 \uc5f0\uae08, \uc9c0\uae09 \uc0ac\uc720 \ubbf8\uad6c\ubd84"
+    }
+  },
+  "USA": {
+    "workingAgeParticipation": 0.7472,
+    "olderParticipation": 0.19215,
+    "year": 2023,
+    "source": "BA:453",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.8049106,
+      "year": 2023,
+      "source": "\ubbf8\uad6d Census SIPP \u00b7 12\uc6d4 \ubcf8\uc778 \uc740\ud1f4\u00b7\uc9c1\uc5ed\uc5f0\uae08"
+    },
+    "earlyPension": {
+      "recipientsOfWorkingAge": 0.0249239,
+      "nonEmployedOfWorkingAge": 0.0161883,
+      "nonEmployedOfAgeBand": 0.0562161,
+      "year": 2023,
+      "source": "\ubbf8\uad6d Census SIPP \u00b7 12\uc6d4"
+    }
+  },
+  "VNM": {
+    "workingAgeParticipation": 0.78339,
+    "olderParticipation": 0.33094,
+    "year": 2023,
+    "source": "BA:1788",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.205,
+      "year": 2019,
+      "source": "\ubca0\ud2b8\ub0a8 VSS\u00b7ILO \u00b7 \uc0ac\ud68c\ubcf4\ud5d8 \ud1f4\uc9c1\uc5f0\uae08"
+    }
+  },
+  "ZAF": {
+    "workingAgeParticipation": 0.59795,
+    "olderParticipation": 0.06132,
+    "year": 2023,
+    "source": "BA:595",
+    "series": "EAP_DWAP_SEX_AGE_RT",
+    "olderPension": {
+      "rate": 0.4937181,
+      "upperRate": 0.9826122,
+      "year": 2023,
+      "source": "\ub0a8\uc544\uacf5 SASSA \u00b7 \ub178\ub839\ubcf4\uc870\uae08\ub9cc",
+      "rangeNote": "60~64\uc138\uac00 \ud3ec\ud568\ub41c \uc9c0\uae09 \ucd1d\uacc4\ub9cc \uc788\uc5b4 \uadf8 \uc5f0\ub839 \uc778\uad6c\ub97c \ubaa8\ub450 \ube80 \ud558\ud55c\uc744 \uc501\ub2c8\ub2e4."
+    }
+  }
+}
